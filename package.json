@@ -1,0 +1,15 @@
+{
+  "name": "almide-js",
+  "version": "0.1.0",
+  "description": "JavaScript/TypeScript binding generator for Almide — wasm-bindgen for .almd",
+  "type": "module",
+  "bin": {
+    "almide-js": "./src/generate.mjs"
+  },
+  "scripts": {
+    "example": "node src/generate.mjs examples/hello/hello.almd --out examples/hello/dist",
+    "test:example": "npm run example && node examples/hello/run.mjs"
+  },
+  "repository": "github:almide/almide-js",
+  "license": "MIT"
+}

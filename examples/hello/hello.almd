@@ -1,0 +1,21 @@
+// hello.almd — smallest export surface that exercises almide-js v0.1.
+//
+// Pure `fn` — no effect, no Result wrapping at the ABI layer. Int /
+// Float / Bool pass through WASM directly. String case (greet) still
+// exists on disk for v0.2 but is skipped by the generator for now.
+
+fn greet(name: String) -> String =
+  "Hello, " + name + "!"
+
+fn add(a: Int, b: Int) -> Int =
+  a + b
+
+fn scale(x: Float) -> Float =
+  x * 2.0
+
+fn is_positive(x: Int) -> Bool =
+  x > 0
+
+effect fn main() -> () = {
+  println(greet("world"))
+}
